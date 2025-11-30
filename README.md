@@ -1,7 +1,10 @@
-## Hi there 👋
+# About me
+- 🌱 I’m currently learning.
 
 <!--
 **postmodern900-code/postmodern900-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+Complete algunas de las indicaciones de las líneas 8 a 15 y elimine las líneas que no desee. Por ejemplo, agregue sus intereses, habilidades, aficiones o un hecho divertido sobre usted mismo.
 
 Here are some ideas to get you started:
 
